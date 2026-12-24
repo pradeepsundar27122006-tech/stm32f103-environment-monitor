@@ -1,6 +1,3 @@
-# stm32f103-environment-monitor
-Temperature and humidity monitor on STM32F103C8T6: register-level firmware (Wokwi), HAL firmware (STM32CubeIDE) and KiCad PCB.
-
 # STM32F103 Environment Monitor
 
 A temperature and humidity monitor built around the STM32F103C8T6. A DHT22 sensor is sampled every two seconds and the result is shown on an SSD1306 OLED display. The repository contains two independent firmware implementations (register-level C and STM32 HAL) and a KiCad design for a bare-chip two-layer board.
